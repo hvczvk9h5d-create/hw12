@@ -1,0 +1,5 @@
+*.class
+hw_notes/
+filtered/
+app.log
+.DS_Store
